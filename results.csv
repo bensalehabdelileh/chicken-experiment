@@ -1,0 +1,7 @@
+group,temperature_C,ventilation,feed,density_birds_m2,weight_42d_g,feed_intake_g,FCR,mortality_pct
+G1,24,good,full,10,2650,4440,1.70,2
+G2,33,good,full,10,2150,3900,1.85,5
+G3,33,poor,full,10,1800,3700,2.10,9
+G4,24,poor,full,10,2400,4250,1.80,4
+G5,24,good,full,20,2400,4200,1.78,4
+G6,24,good,restricted_85pct,10,2300,3850,1.70,2
